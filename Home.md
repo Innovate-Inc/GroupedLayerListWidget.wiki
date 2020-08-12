@@ -15,7 +15,6 @@ Please see the links below for more information:
 * [Live Demo](https://it.innovateteam.com/Outgoing/Demos/Grouped/)
 * [Video Demo](https://www.youtube.com/watch?v=cptre1_TBt4&feature=youtu.be)
 * [How to configure the Grouped LayerList Widget within Esri's Web Application Builder for Developers](https://www.youtube.com/watch?v=4is8ZlKJYZ8&feature=youtu.be)
-* [Grouped Layerlist Widget User Guide]()
 
 ### We would like to thank the [World Wildlife Foundation](https://wwf-sight.org/) for supporting this work.
 Web Application Builder for Developer Version 2.16
